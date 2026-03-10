@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fake URL Detection System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Splash Screen -->
+<div id="splash">
+<h1>Fake URL Detection System</h1>
+<p>Detecting fake websites before they steal your data!</p>
+</div>
+
+<!-- Home Page -->
+<div id="home" style="display:none;">
+
+<!-- Image Slider -->
+<div class="slider-container">
+<div class="slider">
+
+<img src="c:\Users\bssre\Downloads\image1.jpg" class="slide">
+<img src="c:\Users\bssre\Downloads\image2.jpg" class="slide">
+<img src="c:\Users\bssre\Downloads\image3.jpg" class="slide">
+<img src="c:\Users\bssre\Downloads\image4.jpg" class="slide">
+<img src="c:\Users\bssre\Downloads\image5.jpg" class="slide">
+<img src="c:\Users\bssre\Downloads\image6.jpg" class="slide">
+
+</div>
+</div>
+
+<!-- Main UI -->
+<div class="container">
+
+<h2>Phishing URL Detector</h2>
+
+<p>Enter a website URL to check if it is safe or fake.</p>
+
+<input type="text" id="urlInput" placeholder="https://example.com">
+
+<button onclick="analyzeURL()">Analyze URL</button>
+<div class="risk-bar">
+<div id="riskLevel"></div>
+</div>
+
+<div id="result"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
